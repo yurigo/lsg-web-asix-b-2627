@@ -1,0 +1,48 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  /* BASE = phone */
+  background-color: #ffd6d6;
+}
+
+.title {
+  font-size: 3rem;
+}
+
+.title::after {
+  content: "phone";
+}
+
+.icon {
+  width: 150px;
+  height: 150px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  background-image: url("../img/phone-icon.svg");
+}
+
+/* TABLET: desde 600px */
+@media (min-width: 600px) {
+  .page { background-color: #d6f5d6; }
+  .title::after { content: "tablet"; }
+  .icon { background-image: url("../img/tablet-icon.svg"); }
+}
+
+/* LAPTOP: desde 900px */
+@media (min-width: 900px) {
+  .page { background-color: #d6e4ff; }
+  .title::after { content: "laptop"; }
+  .icon { background-image: url("../img/laptop-icon.svg"); }
+}
+
+/* DESKTOP: desde 1200px */
+@media (min-width: 1200px) {
+  .page { background-color: #fff3c4; }
+  .title::after { content: "desktop"; }
+  .icon { background-image: url("../img/desktop-icon.svg"); }
+}

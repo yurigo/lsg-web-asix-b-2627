@@ -1,0 +1,45 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: consolas, monospace, sans-serif;
+}
+
+.red, .blue, .amarillo{
+    padding: 1em;
+}
+
+
+.red{
+    position: relative;
+    width: 300px;
+    top: 10px;
+    left: 10px;
+    /*margin-top: 10px;
+    margin-left: 10px;*/
+    background-color: rgb(255, 131, 131);
+    border: 2px solid red;
+
+    z-index: 1;
+}
+
+.blue{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: rgb(160, 160, 255);
+    border: 2px solid blue;
+}
+
+.amarillo{
+    background-color: rgb(245, 255, 160);
+    border: 2px solid rgb(255, 255, 0);
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
